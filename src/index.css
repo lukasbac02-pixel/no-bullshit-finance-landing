@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-moss: #C8DEC2;
+  --color-onyx: #373A38;
+  --color-snow: #FFFFFF;
+
+  --font-sans: "Poppins", "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-snow);
+    color: var(--color-onyx);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: -0.05em;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Cursor Styles */
+body.custom-cursor-enabled,
+body.custom-cursor-enabled * {
+  cursor: none !important;
+}
